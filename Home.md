@@ -1,5 +1,5 @@
 # The lunchclubapp-frontend wiki!
 
 ## Links:
-* Frontend routes
-* Sample state
++ [Sample State](sample-state)
++ [Frontend Routes and Component Hierarchy](frontend-routes-components)
