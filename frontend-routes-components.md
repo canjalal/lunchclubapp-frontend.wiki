@@ -1,5 +1,5 @@
 * /
-This route checks for a session token and if found will redirect to /members, /restaurants or /clubs if found
+This route checks for a session token and if found will redirect to /members
     * NavBar
     * HeroPage
     * CardFeature
